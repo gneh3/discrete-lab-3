@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="discrete-lab-3/discrete-lab-3.vcxproj" Id="be4bfa7f-2554-459d-8d66-5be6044c44fa" />
+</Solution>
